@@ -22,4 +22,21 @@
 <li>Punto a Punto: Este tipo de configuración permite que cada equipo sea responsable de la información que comparte y deja entrar. Este tipo de redes es buena cuando el número de equipos es menor a 10, la seguridad no es un problema y no se espera un crecimiento muy grande.</li>
 <li>Basadas en Servidor: En este tipo de configuración existe un servidor que se encarga de prestarle servicios a los demás equipos y es el que administra toda la información compartida entre los otros equipos. Este tipo de red soporta miles de equipos.</li>
 </ul>
+<H1>Interredes</H1>
+<p>La conectividad interredes permite conectar diferentes redes separando los aspectos de comunicación y tecnología de red y ocultando los detalles de bajo nivel.</p>
+<H1>Redes basadas en niveles</H1>
+<ul>El intercabio de datos entre dos equipos puede ser complejo, por esto se divide el proceso en diferentes niveles que simplifiquen el intercambio de información, cada nivel ayuda al otro para cumplir el objetivo principal, estos niveles pueden ser:
+<li>Reconocer los datos</li>
+<li>Dividir los datos</li>
+<li>Identificar al receptor</li>
+<li>Comprobar errores</li>
+<li>Enviar la información</li>
+</ul>
+<H1>Protocolos de comunicación</H1>
+<ul>Son reglas que se deben cumplir en un orden especifico para garantizar una buena conexión y transferencia de datos entre varios equipos. Existen muchos protocolos pero para que pueda haber una comunicación entre dos equipos, estos deben usar el mismo protocolo. Algunos protocolos son:
+<li>TCP/IP</li>
+<li>IPX/SPX</li>
+<li>X.25</li>
+<li>AppleTalk</li>
+<li>DECnet</li>
 
