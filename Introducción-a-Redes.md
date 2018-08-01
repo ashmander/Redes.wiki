@@ -39,4 +39,21 @@
 <li>X.25</li>
 <li>AppleTalk</li>
 <li>DECnet</li>
-
+</ul>
+<H1>Modelos de Referencias</H1>
+<p>Son abstracciones que permiten entender el funcionamiento de los protocolos y la arquitectura de los sistemas</p>
+<H1>Dirección IP</H1>
+<p>La IP (Intertet Protocol) es un protocolo de comunicación que consta de un número de 32 bits representado en forma decimal como cuatro secciones de tres dígitos separados por un punto. Cada IP asignado a un host es único. Hay diferentes tipos de IP que pueden ser:</p>
+<ul>
+<li>IP pública</li>
+<li>IP privada</li>
+<li>IP estática</li>
+<li>IP dinámica</li>
+<li>Redes de clase A</li>
+<li>Redes de clase B</li>
+<li>Redes de clase C</li>
+</ul>
+<H1>Nombre de Dominio</H1>
+<p>El nombre de dominio o DNS es una manera mas fácil de ingresar y recordar un IP, mientras que una IP esta compuesta por un numero muy largo, el DNS esta compuesto por caracteres alfanuméricos que representan a ese IP.</p>
+<H1>Puerto de Red</H1>
+<p>Los puertos sirven para resivir y enviar información.
