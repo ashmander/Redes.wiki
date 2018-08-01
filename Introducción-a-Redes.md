@@ -9,6 +9,17 @@
 <li>Redes de Área Amplia (WAN): Son redes con un alcance geográfico mas amplio, por ejemplo organizaciones que se extienden a varias ciudades. La conexión entre usuarios puede ser lenta y propensa a errores.</li>
 <li>Redes Metropolitanas (MAN): Son redes que pueden abarcar una ciudad y se usan generalmente para conectar diferentes organizaciones para facilitar la comunicación entre estas.</li>
 </ul>
-
- 
+<H1>Estructura de una red</H1>
+<p>La forma que toma una red cuando conecta usuarios se denomina topología. La red esta compuesta por maquinas hosts, que se pueden interconectar, y una Subred de comunicaciones que permite interconectar a los hosts</p>
+<ul>Las tres topologías básicas son las siguientes:
+<li>Topología en Bus: Consta de un solo cable llamado línea principal que conecta a todos los equipos, suele usarse en redes LAN.</li>
+<li>Topología en Estrella: Consta de un componente central llamado concentrador que conecta a todos los equipos, si el concentrador falla, la red se bloquea.</li>
+<li>Topología en Anillo: Consiste en conectar todos los equipos formando un círculo, por lo tanto cualquier mensaje que comparta un equipo a otro, va a pasar por todos los demás equipos, esto quiere decir que si falla algún equipo la red se puede ver interrumpida.</li>
+</ul>
+<H1>Funcionamiento de una red</H1>
+<p>Para que una red funcione necesita de nodos y enlaces, los nodos son objetos que pueden conectarse entre si y los enlaces son los caminos para que los nodos se conecten. Sin embargo, no solo se trata de conectar nodos, se debe asegurar que el intercambio de información entre estos sea confiable y seguro.</p>
+<ul>Según el funcionamiento de la red se puede clasificar en dos grandes grupos:
+<li>Punto a Punto: Este tipo de configuración permite que cada equipo sea responsable de la información que comparte y deja entrar. Este tipo de redes es buena cuando el número de equipos es menor a 10, la seguridad no es un problema y no se espera un crecimiento muy grande.</li>
+<li>Basadas en Servidor: En este tipo de configuración existe un servidor que se encarga de prestarle servicios a los demás equipos y es el que administra toda la información compartida entre los otros equipos. Este tipo de red soporta miles de equipos.</li>
+</ul>
 
