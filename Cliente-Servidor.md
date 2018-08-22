@@ -19,12 +19,12 @@ Los puertos tienen una asignación dinámica o universal. La universal tiene un 
 <b>Sockets en Java</b>
 Sirven para conectar a un cliente con un equipo remoto mediante una conexión TCP. hay dos tipos de clases en java, esta la clase Socket para el Cliente y la clase ServerSocket para el servidor.
 <b>Clase Socket</b>
-<ul>Constructores:
+<ul><b>Constructores:</b>
 <li>Socket(String direccion, int puerto) throws IOException</li>
 <li>Socket(InetAddress direccion, int puerto) throws IOException</li>
 <li>Socket(String direccion, int puerto, InetAddress direccionLocal, int puertoLocal) throws IOException</li>
 <li>Socket(InetAddress direccion, int puerto, InetAddress direccionLocal, int puertoLocal) throws IOException</li>
-Métodos
+<b>Métodos</b>
 <li>InputStream getInputStream() throws IOException</li>
 <li>OutputStream getOutputStream() throws IOException</li>
 <li>void close() throws IOException</li>
@@ -33,7 +33,7 @@ Métodos
 <li>InetAddress getLocalAddress()</li>
 <li>int getLocalPort()</li>
 <li>String toString()</li>
-Excepciones
+<b>Excepciones</b>
 <li>IOException
 <li>BindException: No fue posible enlazar la dirección o puerto solicitado al socket</li>
 <li>ConnectException: Indica que no hay un servidor escuchando en el puerto especificado.</li>
