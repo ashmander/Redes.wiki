@@ -1,0 +1,6 @@
+Se tiene la necesidad de dividir una red LAN en varias redes LAN para minimizar costos, permitir un trabajo mas práctico, mas capacidad y mayor confiabilidad. Sin embargo, en algunas ocasiones es necesario que estas redes se conecten y esto se puede lograr a través de los puentes, que mantienen la autonomía de cada red LAN. Estos puentes pueden ser transparentes a la conexión gracias a dos algoritmos que son:
+<ul>
+<li><b>Puentes de Aprendizaje:</b> Es un algoritmo que usa el aprendizaje hacía atrás, consiste en recibir una dirección de destino y un puerto de origen, si no se conoce la dirección de destino se hace una inundación, si la dirección de destino es igual que el puerto de origen se cancela la trama y si la dirección de destino es diferente al puerto de origen entonces se reenvía la trama por el puerto de destino.</li>
+<li><b>Puentes con Árbol de Expansión:</b> Es un algoritmo de distribución creado por Radia Perlman con el objetivo de conectar redes LAN sin ciclos, el proceso para lograr este objetivo primero se encuentra la raíz, que seria el nodo de menor id, después se encuentran los caminos mas cortos desde la raíz hasta los demás nodos empezando por los que se alcanzan directamente y se sigue así hasta completar todo el árbol. Después este algoritmo se estandarizo como el IEEE 802.1D</li>
+</ul>
+<b>
